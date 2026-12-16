@@ -10,7 +10,7 @@ The ultimate one-stop development suite for automation equipment software. Desig
 
 
 
-<img src="./gui.jpg" alt="联系微信" width="900" height="600">
+<img src="./gui.jpg" alt="联系微信" width="900" height="800">
 
 ## 1. EasyAutomat（TM）优势
 

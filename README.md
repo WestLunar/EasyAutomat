@@ -39,6 +39,7 @@ The ultimate one-stop development suite for automation equipment software. Desig
 ## 2. **安装软件**
 
   i.   集成开发环境软件**EAStudio-Setup.exe**;
+  
   ii.  设备端软件**EADaemon_Dev-Setup.exe**（开发版）或 EADaemon_Full-Setup.exe（完全版）。
 
 ## 3. 新手上路

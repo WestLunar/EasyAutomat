@@ -1,6 +1,6 @@
 # EasyAutomat
 一站式"自动化设备软件"开发套件，专为自动化设备软件工程师而设计。提升开发效率，降低开发难度。
-
+The ultimate one-stop development suite for automation equipment software. Designed specifically for engineers to maximize efficiency and minimize complexity.
 
 # 用户开发指南V1.0
 
